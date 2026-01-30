@@ -95,3 +95,33 @@ td:nth-child(2) {
     width: 200px;
     min-width: 100px;
 }
+/* Container chứa danh sách ảnh */
+.image-gallery {
+    display: flex;
+    flex-wrap: wrap; /* Nếu nhiều ảnh quá sẽ tự xuống dòng */
+    gap: 5px;       /* Khoảng cách giữa các ảnh */
+}
+
+/* Định dạng từng ảnh nhỏ */
+/* Tìm và thay thế đoạn .prod-img cũ */
+.prod-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover; /* Giữ tỷ lệ ảnh không bị méo */
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    background-color: #f0f0f0;
+}
+
+.prod-img:hover {
+    transform: scale(1.2); /* Phóng to khi di chuột để kiểm tra */
+    z-index: 10;
+    border-color: #4dabf7;
+}
+
+.image-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px; /* Tăng khoảng cách giữa các ảnh */
+justify-content: flex-start;
+}
