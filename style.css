@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.toolbar {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+input, select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Header bảng */
+th {
+    background-color: #333;
+    color: white;
+}
+
+/* YÊU CẦU: 1 dòng đen (xám đậm) 1 dòng trắng */
+tbody tr:nth-child(even) {
+    background-color: #ffffff; /* Dòng trắng */
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #f2f2f2; /* Dòng xám nhạt để dễ đọc hơn màu đen tuyền */
+    /* Nếu muốn đen hẳn thì dùng: background-color: #333; color: white; */
+}
+
+/* Hiển thị toàn bộ hình */
+.img-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    max-width: 250px;
+}
+.img-list {
+    display: flex;
+    flex-wrap: wrap; /* Cho phép ảnh xuống dòng nếu nhiều ảnh */
+    gap: 5px;       /* Khoảng cách giữa các ảnh nhỏ */
+    justify-content: flex-start;
+    padding: 5px;
+}
+.prod-img {
+    width: 60px;        /* Độ rộng cố định */
+    height: 60px;       /* Chiều cao cố định */
+    object-fit: cover;  /* Giúp ảnh không bị méo khi co lại */
+    border-radius: 4px; /* Bo góc nhẹ cho đẹp */
+    border: 1px solid #ddd;
+    display: block;
+}
+
+/* Phân trang */
+.pagination {
+    margin-top: 20px;
+    display: flex;
+    gap: 5px;
+}
+
+.pagination button {
+    padding: 5px 10px;
+    cursor: pointer;
+    border: 1px solid #333;
+    background: white;
+}
+
+.pagination button.active {
+    background: #333;
+    color: white;
+}
+td:nth-child(2) {
+    width: 200px;
+    min-width: 100px;
+}
